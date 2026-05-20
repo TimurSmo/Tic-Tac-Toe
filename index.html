@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="container">
+    <header>
+      <h1 class="logo">TIC<span>TAC</span>TOE</h1>
+    </header>
+    <div class="scoreboard">
+      <div class="score-card" id="score-x">
+        <span class="score-label">Player X</span>
+        <span class="score-value" id="wins-x">0</span>
+      </div>
+      <div class="score-card draws">
+        <span class="score-label">Draws</span>
+        <span class="score-value" id="draws">0</span>
+      </div>
+      <div class="score-card" id="score-o">
+        <span class="score-label">Player O</span>
+        <span class="score-value" id="wins-o">0</span>
+      </div>
+    </div>
+    <div class="status-bar">
+      <div class="turn-indicator" id="turn-indicator">
+        <span class="turn-token" id="turn-token">X</span>
+        <span id="status-text">Player X's turn</span>
+      </div>
+    </div>
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+    <button class="restart-btn" id="restart-btn">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+      New Game
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
